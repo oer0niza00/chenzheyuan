@@ -1,0 +1,649 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #080808;
+    color: #f5f0e6;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #080808, #252016);
+    color: #d4af70;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    letter-spacing: 7px;
+    font-size: 35px;
+}
+
+header p {
+    letter-spacing: 2px;
+}
+
+/* NAVIGATION */
+nav {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #d4af70;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #d4af70;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* SECTION */
+section {
+    background: #151515;
+    margin: 35px auto;
+    padding: 40px 25px;
+    max-width: 1000px;
+    text-align: center;
+    border: 1px solid #d4af70;
+    border-radius: 12px;
+}
+
+h2, h3 {
+    color: #d4af70;
+}
+
+/* DRAMA */
+.drama-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.drama-card {
+    background: #17130d;
+    border: 1px solid #d4af70;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.drama-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 15px #d4af70;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border: 2px solid #d4af70;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #d4af70;
+}
+
+/* LIGHTBOX */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    border: 2px solid #d4af70;
+    border-radius: 12px;
+}
+
+#close {
+    position: absolute;
+    top: 25px;
+    right: 40px;
+    color: #d4af70;
+    font-size: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#close:hover {
+    color: white;
+    transform: scale(1.2);
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #d4af70;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 1px solid #d4af70;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+        letter-spacing: 4px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    section {
+        margin: 20px 12px;
+        padding: 25px 15px;
+    }
+
+    .gallery img {
+        height: 250px;
+    }
+}
+/* GALLERY LEBIH ELEGAN */
+
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border: 3px solid #d4af70;
+    border-radius: 15px;
+    transition: 0.4s;
+    box-shadow: 0 5px 15px rgba(212, 175, 112, 0.2);
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(212, 175, 112, 0.5);
+}
+/* PHOTO POPUP ELEGAN */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#lightbox-img {
+    max-width: 85%;
+    max-height: 85vh;
+    object-fit: contain;
+    border: 3px solid #d4af70;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(212, 175, 112, 0.5);
+}
+
+#close {
+    position: absolute;
+    top: 25px;
+    right: 40px;
+    color: #d4af70;
+    font-size: 45px;
+    cursor: pointer;
+}
+/* ANIMASI MENU NAVIGASI */
+
+nav a {
+    color: #d4af70;
+    text-decoration: none;
+    transition: 0.4s ease;
+    position: relative;
+}
+
+nav a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px #d4af70;
+    transform: translateY(-3px);
+}
+
+/* GARIS EMAS */
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #d4af70;
+    bottom: -5px;
+    left: 0;
+    transition: 0.4s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+/* ANIMASI JUDUL UTAMA */
+
+header h1 {
+    animation: fadeGold 2s ease-in-out;
+    text-shadow: 0 0 10px rgba(212, 175, 112, 0.4);
+}
+
+@keyframes fadeGold {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* EFEK CAHAYA EMAS */
+
+header h1:hover {
+    text-shadow: 0 0 15px #d4af70,
+                 0 0 30px #d4af70;
+    transition: 0.5s;
+}
+/* FOTO CHEN ZHE YUAN */
+.home-photo {
+    width: 250px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #d4af70;
+    box-shadow: 0 0 20px rgba(212, 175, 112, 0.5);
+    display: block;
+    margin: 25px auto;
+}
+/* ANIMASI BAGIAN WELCOME */
+#welcome {
+    text-align: center;
+    padding: 40px 20px;
+    animation: welcomeFade 2s ease;
+}
+
+#welcome h2 {
+    color: #d4af70;
+    font-size: 32px;
+    text-shadow: 0 0 12px rgba(212, 175, 112, 0.5);
+}
+
+#welcome p {
+    color: #f5f5f5;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+@keyframes welcomeFade {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* FOTO PROFIL */
+.profile-photo {
+    width: 250px;
+    height: 320px;
+    object-fit: cover;
+    border: 3px solid #d4af70;
+    border-radius: 20px;
+    display: block;
+    margin: 25px auto;
+    box-shadow: 0 0 20px rgba(212, 175, 112, 0.5);
+    transition: transform 0.5s ease;
+}
+
+.profile-photo:hover {
+    transform: scale(1.05);
+}
+
+/* BAGIAN DRAMA */
+#drama {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#drama h2 {
+    color: #d4af70;
+    font-size: 32px;
+    text-shadow: 0 0 12px rgba(212, 175, 112, 0.5);
+}
+
+#drama p {
+    color: white;
+    font-size: 16px;
+}
+
+.drama-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.drama-card {
+    background: #171717;
+    border: 2px solid #d4af70;
+    border-radius: 15px;
+    padding: 25px;
+    width: 220px;
+    transition: 0.4s;
+    box-shadow: 0 0 12px rgba(212, 175, 112, 0.2);
+}
+
+.drama-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(212, 175, 112, 0.6);
+}
+
+.drama-card h3 {
+    color: #d4af70;
+    font-size: 22px;
+}
+
+.drama-card p {
+    color: white;
+}
+.drama-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.drama-card {
+    animation: dramaAppear 1s ease forwards;
+}
+
+@keyframes dramaAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PROFIL CHEN ZHE YUAN */
+#profile {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#profile h2 {
+    color: #d4af70;
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 12px rgba(212, 175, 112, 0.5);
+}
+
+#profile p {
+    color: white;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 10px auto;
+}
+
+#profile strong {
+    color: #d4af70;
+}
+
+#profile h3 {
+    color: #d4af70;
+    font-size: 24px;
+    margin-top: 35px;
+}
+.biodata-card {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #171717;
+    border: 2px solid #d4af70;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(212, 175, 112, 0.3);
+}
+
+.biodata-card p {
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px solid #55452b;
+}
+
+/* PERJALANAN KARIER */
+.career-card {
+    max-width: 700px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #171717;
+    border: 2px solid #d4af70;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(212, 175, 112, 0.3);
+    transition: 0.4s;
+}
+
+.career-card:hover {
+    box-shadow: 0 0 30px rgba(212, 175, 112, 0.6);
+    transform: translateY(-5px);
+}
+
+.career-card h3 {
+    color: #d4af70;
+    text-align: center;
+}
+
+.career-card p {
+    color: white;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+/* ANIMASI JUDUL UTAMA */
+#home h1 {
+    animation: goldTitleGlow 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes goldTitleGlow {
+    from {
+        text-shadow: 0 0 5px #d4af70;
+    }
+
+    to {
+        text-shadow:
+            0 0 15px #d4af70,
+            0 0 30px #d4af70,
+            0 0 45px #b8860b;
+    }
+}
+.home-photo {
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    animation: photoGlow 3s ease-in-out infinite alternate;
+}
+
+.home-photo:hover {
+    transform: scale(1.05);
+}
+
+@keyframes photoGlow {
+    from {
+        box-shadow: 0 0 10px #d4af70;
+    }
+
+    to {
+        box-shadow: 0 0 30px #d4af70,
+                    0 0 45px rgba(212, 175, 112, 0.5);
+    }
+}
+
+/* TOMBOL BERANDA */
+.home-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #d4af70, #f5df9b);
+    color: #171717;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    border: 2px solid #d4af70;
+    transition: 0.4s;
+}
+
+.home-button:hover {
+    background: transparent;
+    color: #d4af70;
+    box-shadow: 0 0 20px #d4af70;
+    transform: translateY(-5px);
+}
+
+/* ANIMASI BERANDA */
+#welcome h2 {
+    animation: welcomeText 1.2s ease;
+}
+
+#welcome p {
+    animation: welcomeText 1.8s ease;
+}
+
+.home-button {
+    animation: welcomeText 2.2s ease;
+}
+
+@keyframes welcomeText {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MEMPERBESAR FOTO GALERI */
+
+#gallery {
+    max-width: 1200px;
+    width: 95%;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border: 3px solid #d4af70;
+    border-radius: 18px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+@media (max-width: 700px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 350px;
+    }
+}
+.music-control {
+    text-align: center;
+    margin: 20px;
+}
+
+.music-control button {
+    background-color: gold;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.music-control button:hover {
+    background-color: #d4af37;
+}
+.music-control label {
+    color: gold;
+    margin-left: 10px;
+}
+
+.music-control input[type="range"] {
+    accent-color: gold;
+    cursor: pointer;
+}
+
+/* ANIMASI SELAMAT DATANG */
+
+#welcome h1 {
+    animation: welcomeAnimation 2s ease-in-out;
+}
+
+@keyframes welcomeAnimation {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+        text-shadow: 0 0 0 transparent;
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        text-shadow: 0 0 15px #d6b36a;
+    }
+}

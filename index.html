@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chen Zhe Yuan Fan Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   <header id="home">
+    <h1>CHEN ZHE YUAN</h1>
+    <p>Selamat Datang di Dunia Kecilnya ♡</p>
+</header>
+
+<nav>
+    <a href="#home">Beranda</a>
+    <a href="#profile">Profil</a>
+    <a href="#drama">Drama</a>
+    <a href="#gallery">Galeri</a>
+</nav>
+
+    <section id="welcome">
+    <h2>Selamat Datang!</h2>
+
+    <img src="chenbaru.jpg" alt="Chen Zhe Yuan" class="home-photo">
+
+    <p>Selamat datang di website penggemar Chen Zhe Yuan.</p>
+    <p>Tempat untuk mengapresiasi karya dan bakatnya.</p>
+    <a href="#drama" class="home-button">
+    Jelajahi Drama ♡
+</a>
+</section>
+  
+<section id="profile">
+    <h2>Profil Chen Zhe Yuan</h2>
+
+   <img src="profil.jpg" alt="Foto Chen Zhe Yuan" class="profile-photo">
+
+  <div class="biodata-card">
+    <p><strong>Nama:</strong> Chen Zhe Yuan</p>
+    <p><strong>Nama Mandarin:</strong> 陈哲远</p>
+    <p><strong>Tanggal Lahir:</strong> 29 Oktober 1996</p>
+    <p><strong>Tempat Lahir:</strong> Shenzhen, Guangdong, Tiongkok</p>
+    <p><strong>Kebangsaan:</strong> Tiongkok</p>
+    <p><strong>Profesi:</strong> Aktor</p>
+</div>
+ 
+<div class="career-card">
+    <h3>Perjalanan Karier</h3>
+
+    <p>
+        Chen Zhe Yuan memulai perjalanan kariernya
+        pada tahun 2015 melalui acara pencarian bakat
+        King of Pop. Ia kemudian dikenal melalui
+        berbagai drama Tiongkok, salah satunya Hidden Love.
+    </p>
+</div>
+</section>
+
+<section id="drama">
+    <h2>Drama yang Dibintangi</h2>
+    <p>Berbagai drama yang dibintangi Chen Zhe Yuan.</p>
+
+    <div class="drama-container">
+
+     <div class="drama-card">
+    <img src="hiddenlove.jpg" alt="Poster Hidden Love">
+    <h3>Hidden Love</h3>
+    <p>Drama romantis</p>
+</div>
+
+     <div class="drama-card">
+    <img src="mr-bad.jpg" alt="Poster Mr. Bad">
+    <h3>Mr. Bad</h3>
+    <p>Drama fantasi</p>
+</div>
+
+       <div class="drama-card">
+    <img src="princess-royal.jpg" alt="Poster The Princess Royal">
+    <h3>The Princess Royal</h3>
+    <p>Drama sejarah</p>
+</div>
+
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Galeri Foto</h2>
+    <p>Berbagai foto indah Chen Zhe Yuan.</p>
+
+    <div class="gallery">
+        <img src="chen1.jpg" alt="Chen Zhe Yuan">
+        <img src="chen2.jpg" alt="Chen Zhe Yuan">
+        <img src="chen3.jpg" alt="Chen Zhe Yuan">
+    </div>
+</section>
+
+    <!-- PHOTO POPUP -->
+    <div id="lightbox" class="lightbox">
+       <span id="close">♡</span>
+        <img id="lightbox-img" src="" alt="Chen Zhe Yuan">
+    </div>
+
+<footer>
+    <p>♡ Website Penggemar Chen Zhe Yuan ♡</p>
+    <p>Hak Cipta © 2026</p>
+    <p>Dibuat dengan Penuh Cinta ♡</p>
+</footer>
+
+<audio id="background-music" loop>
+    <source src="elegant-piano.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music-control">
+    <button id="playMusic">♫ Play Music</button>
+    <button id="pauseMusic">Ⅱ Pause</button>
+
+    <label for="volumeControl">Volume:</label>
+    <input type="range" id="volumeControl"
+           min="0" max="1" step="0.01" value="0.5">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
